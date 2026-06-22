@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Terra Café</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <script
+      src="https://kit.fontawesome.com/a60b0a5908.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+
+  <body>
+    <header class="navbar">
+      <div class="nav-container">
+        <a href="#home" class="logo">
+          <i class="fa-solid fa-mug-saucer"></i>
+          <span>Terra Café</span>
+        </a>
+
+        <nav class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#menu">Menu</a>
+          <a href="#about">About</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#order" class="order-btn">Order Now</a>
+
+        <button class="menu-toggle" type="button" aria-label="Open menu">
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="hero-small-title">WELCOME TO TERRA CAFÉ</p>
+
+        <h1>
+          Authentic Brazilian <br />
+          <span>Coffee Experience</span>
+        </h1>
+
+        <p class="hero-text">
+          Freshly brewed coffee, warm atmosphere and handmade treats inspired by
+          the heart of Brazil.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#menu" class="btn primary-btn">View Menu</a>
+          <a href="#contact" class="btn secondary-btn">Visit Us</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-header">
+        <p class="section-small-title">OUR SPECIALS</p>
+        <h2>Menu Highlights</h2>
+        <p class="section-text">
+          Fresh coffee, warm flavours and Brazilian-inspired treats made with
+          care.
+        </p>
+      </div>
+
+      <div class="menu-container">
+        <article class="menu-card">
+          <div class="menu-image">
+            <img src="image/foto2.jpg" alt="Brazilian Espresso" />
+            <span class="menu-badge">Best Seller</span>
+          </div>
+
+          <div class="menu-card-content">
+            <div class="menu-card-title">
+              <h3>Brazilian Espresso</h3>
+              <span>£4.45</span>
+            </div>
+
+            <p>
+              Rich, bold and intense. Made from single-origin Santos beans with
+              a velvety crema.
+            </p>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-image">
+            <img src="image/foto3.jpg" alt="Signature Latte" />
+            <span class="menu-badge">House Favourite</span>
+          </div>
+
+          <div class="menu-card-content">
+            <div class="menu-card-title">
+              <h3>Signature Latte</h3>
+              <span>£4.95</span>
+            </div>
+
+            <p>
+              Our house espresso with silky steamed milk and a delicate
+              hand-poured latte art.
+            </p>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-image">
+            <img src="image/foto4.jpg" alt="Cold Brew" />
+          </div>
+
+          <div class="menu-card-content">
+            <div class="menu-card-title">
+              <h3>Cold Brew</h3>
+              <span>£4.75</span>
+            </div>
+
+            <p>
+              Steeped slowly for a smooth, naturally sweet and refreshing coffee
+              flavour.
+            </p>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-image">
+            <img src="image/foto5.jpg" alt="Cappuccino" />
+          </div>
+
+          <div class="menu-card-content">
+            <div class="menu-card-title">
+              <h3>Cappuccino</h3>
+              <span>£4.50</span>
+            </div>
+
+            <p>
+              A classic espresso drink with steamed milk and soft foam, rich and
+              comforting.
+            </p>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-image">
+            <img src="image/foto6.jpg" alt="Cinnamon Rolls" />
+            <span class="menu-badge">Fresh Daily</span>
+          </div>
+
+          <div class="menu-card-content">
+            <div class="menu-card-title">
+              <h3>Cinnamon Rolls</h3>
+              <span>£4.85</span>
+            </div>
+            <p>
+              Soft, sweet and buttery cinnamon rolls with a warm caramelised
+              finish. A cosy treat for any time of the day.
+            </p>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-image">
+            <img src="image/foto11.jpg" alt="Chocolate Chip Cookies" />
+            <span class="menu-badge">Sweet Treat</span>
+          </div>
+
+          <div class="menu-card-content">
+            <div class="menu-card-title">
+              <h3>Chocolate Chip Cookies</h3>
+              <span>£3.95</span>
+            </div>
+
+            <p>
+              Freshly baked cookies with rich chocolate chips, soft in the
+              centre and golden on the outside. Perfect with a cup of coffee.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <div class="menu-button-wrapper">
+        <button class="full-menu-btn" id="fullMenuBtn">See Full Menu</button>
+      </div>
+
+      <div class="full-menu" id="fullMenu">
+        <h3>Full Menu</h3>
+
+        <div class="full-menu-container">
+          <article class="menu-card">
+            <div class="menu-image">
+              <img src="image/foto17.jpg" alt="Iced Caramel Latte" />
+            </div>
+
+            <div class="menu-card-content">
+              <div class="menu-card-title">
+                <h3>Iced Caramel Latte</h3>
+                <span>£4.95</span>
+              </div>
+
+              <p>
+                A smooth iced latte with creamy milk, espresso and sweet caramel
+                drizzle. Refreshing, rich and perfect for warm days.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-image">
+              <img src="image/foto18.jpg" alt="Caramel Iced Coffee" />
+            </div>
+
+            <div class="menu-card-content">
+              <div class="menu-card-title">
+                <h3>Caramel Iced Coffee</h3>
+                <span>£3.50</span>
+              </div>
+
+              <p>
+                Cold coffee served over ice with creamy milk and caramel swirls.
+                Sweet, smooth and full of flavour
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-image">
+              <img src="image/foto19.jpg" alt="Whipped Caramel Frappe" />
+            </div>
+
+            <div class="menu-card-content">
+              <div class="menu-card-title">
+                <h3>Whipped Caramel Frappe</h3>
+                <span>£4.50</span>
+              </div>
+
+              <p>
+                A chilled caramel coffee drink topped with whipped cream and
+                golden caramel sauce. Creamy, sweet and indulgent.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-image">
+              <img src="image/foto20.jpg" alt="Classic Black Coffee" />
+            </div>
+
+            <div class="menu-card-content">
+              <div class="menu-card-title">
+                <h3>Classic Black Coffee</h3>
+                <span>£3.50</span>
+              </div>
+
+              <p>
+                Freshly brewed black coffee with a bold aroma and deep roasted
+                flavour. Simple, strong and timeless.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-image">
+              <img src="image/foto21.jpg" alt="Café Latte" />
+            </div>
+
+            <div class="menu-card-content">
+              <div class="menu-card-title">
+                <h3>Café Latte</h3>
+                <span>£3.50</span>
+              </div>
+
+              <p>
+                Smooth espresso blended with steamed milk and finished with
+                delicate latte art. Soft, creamy and comforting.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-image">
+              <img src="image/foto22.jpg" alt="Cinnamon Cappuccino" />
+            </div>
+
+            <div class="menu-card-content">
+              <div class="menu-card-title">
+                <h3>Cinnamon Cappuccino</h3>
+                <span>£3.50</span>
+              </div>
+
+              <p>
+                A warm cappuccino with soft milk foam and a dusting of cinnamon.
+                Rich, cosy and full of aroma.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-image">
+              <img src="image/foto23.jpg" alt="Creamy Caramel Macchiato" />
+            </div>
+
+            <div class="menu-card-content">
+              <div class="menu-card-title">
+                <h3>Creamy Caramel Macchiato</h3>
+                <span>£3.50</span>
+              </div>
+
+              <p>
+                Layered espresso and milk topped with whipped cream, caramel
+                drizzle and a touch of cocoa. Sweet, creamy and elegant.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-image">
+              <img src="image/foto24.jpg" alt="Spiced Hot Chocolate" />
+            </div>
+
+            <div class="menu-card-content">
+              <div class="menu-card-title">
+                <h3>Spiced Hot Chocolate</h3>
+                <span>£3.50</span>
+              </div>
+
+              <p>
+                Rich hot chocolate topped with whipped cream, cinnamon and warm
+                spices. A cosy drink for chocolate lovers.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-image">
+              <img src="image/foto25.jpg" alt="Hazelnut Hot Chocolate" />
+            </div>
+
+            <div class="menu-card-content">
+              <div class="menu-card-title">
+                <h3>Hazelnut Hot Chocolate</h3>
+                <span>£3.50</span>
+              </div>
+
+              <p>
+                Creamy hot chocolate topped with whipped cream, chocolate
+                drizzle and crunchy nuts. Sweet, smooth and indulgent.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-image">
+              <img src="image/foto26.jpg" alt="Mixed Doughnuts" />
+            </div>
+
+            <div class="menu-card-content">
+              <div class="menu-card-title">
+                <h3>Mixed Doughnuts</h3>
+                <span>£3.50</span>
+              </div>
+
+              <p>
+                A colourful selection of soft doughnuts with chocolate, vanilla,
+                pink icing and sprinkles. Fun, sweet and freshly made.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-image">
+              <img src="image/foto27.jpg" alt="Caramel Croissants" />
+            </div>
+
+            <div class="menu-card-content">
+              <div class="menu-card-title">
+                <h3>Caramel Croissants</h3>
+                <span>£3.50</span>
+              </div>
+
+              <p>
+                Golden croissants filled with rich caramel cream. Buttery, flaky
+                and perfect with coffee.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-image">
+              <img src="image/foto28.jpg" alt="Chocolate Crêpe Rolls" />
+            </div>
+
+            <div class="menu-card-content">
+              <div class="menu-card-title">
+                <h3>Chocolate Crêpe Rolls</h3>
+                <span>£3.50</span>
+              </div>
+
+              <p>
+                Soft crêpe rolls filled with chocolate and finished with a rich
+                chocolate drizzle. A sweet treat for any time of day.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-container">
+        <div class="about-content">
+          <p class="section-small-title">WHO WE ARE</p>
+
+          <h2>Our Story</h2>
+
+          <p>
+            Terra Café was born from a love of rich coffee, warm moments and the
+            welcoming spirit of Brazilian café culture.
+          </p>
+
+          <p>
+            We carefully select quality beans and pair them with freshly made
+            pastries, creating a cosy place where people can relax, connect and
+            enjoy simple moments with real flavour.
+          </p>
+
+          <p>
+            Our café is more than a coffee shop — it is a warm corner designed
+            to slow you down, wrap you in comfort and send you away a little
+            happier.
+          </p>
+
+          <div class="about-features">
+            <div class="about-feature-card">
+              <i class="fa-solid fa-leaf"></i>
+              <h3>Single-Origin Beans</h3>
+              <p>Sourced from carefully selected coffee farms.</p>
+            </div>
+
+            <div class="about-feature-card">
+              <i class="fa-solid fa-award"></i>
+              <h3>Expert Roasting</h3>
+              <p>Roasted with care for balance, depth and character.</p>
+            </div>
+
+            <div class="about-feature-card">
+              <i class="fa-regular fa-heart"></i>
+              <h3>Warm Hospitality</h3>
+              <p>Every guest is welcomed like a friend at our door.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-image">
+          <img
+            src="image/foto8.jpg"
+            alt="Coffee being prepared at Terra Café"
+          />
+
+          <div class="experience-badge">
+            <strong>10+</strong>
+            <span>Years of Craft</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   <section class="moments-section" id="gallery">
+  <div class="section-header">
+    <p class="section-small-title">MOMENTS</p>
+    <h2>Life at Terra Café</h2>
+  </div>
+
+  <div class="moments-grid">
+    <div class="moment-photo moment-large">
+      <img src="image/foto9.jpg" alt="Terra Café shop front" />
+    </div>
+
+    <div class="moment-photo">
+      <img src="image/foto16.jpg" alt="Inside Terra Café" />
+    </div>
+
+    <div class="moment-photo">
+      <img src="image/foto7.jpg" alt="Latte coffee in hands" />
+    </div>
+
+    <div class="moment-photo">
+      <img src="image/foto15.jpg" alt="Cosy café corner" />
+    </div>
+
+    <div class="moment-photo">
+      <img src="image/foto13.jpg" alt="Fresh croissants" />
+    </div>
+
+      <div class="moment-photo moment-wide">
+      <img src="image/foto10.jpg" alt="Coffee and pastries at Terra Café" />
+    </div>
+  </div>
+</section>
+
+
+<section class="testimonials-section" id="testimonials">
+  <div class="section-header">
+    <p class="section-small-title">TESTIMONIALS</p>
+    <h2>What Our Guests Say</h2>
+    <p class="section-text">
+      Kind words from people who enjoy our coffee, treats and cosy atmosphere.
+    </p>
+  </div>
+
+  <div class="testimonials-container">
+    <article class="testimonial-card">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+
+      <p>
+        The coffee is rich, smooth and full of flavour. Terra Café has such a
+        warm and relaxing atmosphere.
+      </p>
+
+      <div class="guest-info">
+        <div class="guest-avatar">M</div>
+
+        <div>
+          <h3>Maria Silva</h3>
+          <span>Regular Guest</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="testimonial-card">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+
+      <p>
+        A beautiful little café with amazing pastries. The cinnamon rolls and
+        iced caramel latte are my favourites.
+      </p>
+
+      <div class="guest-info">
+        <div class="guest-avatar">J</div>
+
+        <div>
+          <h3>James Carter</h3>
+          <span>Local Customer</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="testimonial-card">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+
+      <p>
+        The perfect place to slow down and enjoy a good cup of coffee. Friendly
+        service and a really cosy feeling.
+      </p>
+
+      <div class="guest-info">
+        <div class="guest-avatar">A</div>
+
+        <div>
+          <h3>Ana Costa</h3>
+          <span>Coffee Lover</span>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="visit-section" id="contact">
+  <div class="section-header">
+    <p class="section-small-title">COME VISIT</p>
+    <h2>Find Us at Terra Café</h2>
+    <p class="section-text">
+      Stop by for freshly brewed coffee, handmade treats and a cosy place to
+      relax.
+    </p>
+  </div>
+
+  <div class="visit-container">
+    <div class="visit-info">
+      <div class="visit-card">
+        <i class="fa-solid fa-location-dot"></i>
+
+        <div>
+          <h3>Our Location</h3>
+          <p>24 Coffee Street, London, UK</p>
+        </div>
+      </div>
+
+      <div class="visit-card">
+        <i class="fa-solid fa-clock"></i>
+
+        <div>
+          <h3>Opening Hours</h3>
+          <p>Monday - Friday: 7:00 AM - 6:00 PM</p>
+          <p>Saturday - Sunday: 8:00 AM - 5:00 PM</p>
+        </div>
+      </div>
+
+      <div class="visit-card">
+        <i class="fa-solid fa-phone"></i>
+
+        <div>
+          <h3>Contact</h3>
+          <p>Phone: 01234 567890</p>
+          <p>Email: hello@terracafe.com</p>
+        </div>
+      </div>
+
+      <a href="#" class="visit-btn">Get Directions</a>
+    </div>
+
+    <div class="visit-map">
+      <iframe
+        src="https://www.google.com/maps?q=London&output=embed"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <a href="#home" class="footer-logo">
+        <i class="fa-solid fa-mug-saucer"></i>
+        <span>Terra Café</span>
+      </a>
+
+      <p>
+        Fresh Brazilian-inspired coffee, handmade treats and a cosy place to
+        slow down.
+      </p>
+
+      <div class="footer-socials">
+        <a href="#" aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="#" aria-label="Facebook">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+
+        <a href="#" aria-label="TikTok">
+          <i class="fa-brands fa-tiktok"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-hours">
+      <h3>Opening Hours</h3>
+
+      <p>Monday - Friday: 7:00 AM - 6:00 PM</p>
+      <p>Saturday: 8:00 AM - 5:00 PM</p>
+      <p>Sunday: 8:00 AM - 4:00 PM</p>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Contact</h3>
+
+      <p>
+        <i class="fa-solid fa-location-dot"></i>
+        24 Coffee Street, London, UK
+      </p>
+
+      <p>
+        <i class="fa-solid fa-phone"></i>
+        01234 567890
+      </p>
+
+      <p>
+        <i class="fa-solid fa-envelope"></i>
+        hello@terracafe.com
+      </p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Terra Café. All rights reserved.</p>
+  </div>
+</footer>
+    <script src="script.js"></script>
+  </body>
+</html>
